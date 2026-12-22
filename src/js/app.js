@@ -104,3 +104,29 @@ document.getElementById("payment-method").onchange = renderCart;
 document.getElementById("copy-pix-btn").onclick = async () => { await navigator.clipboard.writeText(config.store.pixKey); showToast("Pix copiado"); };
 document.getElementById("finish-order-btn").onclick = finishOrder;
 })();
+
+window.addEventListener("scroll", () => {
+  const bar = document.getElementById("topbar");
+  if (bar) bar.classList.toggle("scrolled", window.scrollY > 36);
+}, { passive: true });
+
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach((entry) => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("is-visible");
+      revealObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.08 });
+
+function bindReveal() {
+  document.querySelectorAll(".reveal-item, .product-card, .featured-card").forEach((el, idx) => {
+    if (!el.classList.contains("reveal-item")) el.classList.add("reveal-item");
+    el.style.transitionDelay = `${Math.min(idx % 6, 4) * 45}ms`;
+    revealObserver.observe(el);
+  });
+}
+
+setTimeout(bindReveal, 120);
+const gridEl = document.getElementById("product-grid");
+if (gridEl) new MutationObserver(() => bindReveal()).observe(gridEl, { childList: true });
