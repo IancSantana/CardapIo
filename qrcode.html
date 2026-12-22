@@ -1,0 +1,8 @@
+﻿<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>QR Code</title><link rel="stylesheet" href="./src/css/styles.css"></head>
+<body>
+<header class="topbar"><div class="topbar-inner"><div><h1>QR Code</h1><p id="qr-store-name" class="section-subtitle"></p></div><a class="ghost-btn" href="./index.html">Cardápio</a></div></header>
+<main class="container"><div class="qr-card"><div id="qrcode-box"></div><input class="input" id="qr-url" type="url"><div style="display:flex;gap:8px"><button class="ghost-btn" id="generate-qr-btn" style="flex:1">Atualizar</button><button class="primary-btn" id="download-qr-btn" style="flex:1">Baixar PNG</button></div></div></main>
+<div class="toast hidden" id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="./src/js/storage.js"></script><script src="./src/js/qrcode.js"></script>
+</body></html>
