@@ -1,62 +1,73 @@
-﻿{
-"store": {
-"name": "Brava Burger",
-"tagline": "Artesanal na chapa, pedido direto no WhatsApp.",
-"whatsapp": "5583999999999",
-"pixKey": "000.000.000-00",
-"pixName": "Brava Burger",
-"deliveryFee": 6.00,
-"openHours": "Ter a Dom • 18h às 23h30",
-"address": "Centro • Retirada e Delivery",
-"panelEnabled": true,
-"apiEndpoint": ""
-},
-"categories": [
-{ "id": "burgers", "label": "Burgers" },
-{ "id": "combos", "label": "Combos" },
-{ "id": "sides", "label": "Porções" },
-{ "id": "drinks", "label": "Bebidas" }
-],
-"products": [
 {
-  "id": "smash-duplo",
-  "name": "Smash Duplo Bacon",
-  "category": "burgers",
-  "price": 28.90,
-  "featured": true,
-  "available": true,
-  "ingredients": "Pão brioche selado, 2x blend smash 80g, cheddar duplo, bacon crocante e maionese da casa.",
-  "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
-},
-{
-  "id": "combo-duplo",
-  "name": "Combo Smash Duplo",
-  "category": "combos",
-  "price": 39.90,
-  "featured": true,
-  "available": true,
-  "ingredients": "Smash Duplo Bacon + batata rústica individual + refrigerante lata 350ml.",
-  "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80"
-},
-{
-  "id": "batata-cheddar",
-  "name": "Batata Cheddar e Bacon",
-  "category": "sides",
-  "price": 21.00,
-  "featured": true,
-  "available": true,
-  "ingredients": "Porção 300g de batata palito crocante coberta com creme de cheddar e farofa de bacon.",
-  "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
-},
-{
-  "id": "coca-lata",
-  "name": "Coca-Cola Lata 350ml",
-  "category": "drinks",
-  "price": 6.00,
-  "featured": false,
-  "available": true,
-  "ingredients": "Lata 350ml bem gelada.",
-  "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
-}
-]
+  "store": {
+    "name": "Brava Burger",
+    "tagline": "Artesanal na chapa, pedido direto no WhatsApp.",
+    "heroImage": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80",
+    "whatsapp": "5583999999999",
+    "pixKey": "000.000.000-00",
+    "pixName": "Brava Burger",
+    "deliveryFee": 6.00,
+    "openHours": "Ter a Dom • 18h às 23h30",
+    "address": "Centro • Retirada e Delivery",
+    "panelEnabled": true,
+    "apiEndpoint": ""
+  },
+  "categories": [
+    { "id": "burgers", "label": "Burgers" },
+    { "id": "combos", "label": "Combos" },
+    { "id": "sides", "label": "Porções" },
+    { "id": "drinks", "label": "Bebidas" }
+  ],
+  "products": [
+    {
+      "id": "smash-duplo",
+      "name": "Smash Duplo Bacon",
+      "category": "burgers",
+      "price": 28.90,
+      "featured": true,
+      "available": true,
+      "ingredients": "Pão brioche selado, 2x blend smash 80g, cheddar duplo, bacon crocante e maionese da casa.",
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "classic-brava",
+      "name": "Classic Brava",
+      "category": "burgers",
+      "price": 24.90,
+      "featured": false,
+      "available": true,
+      "ingredients": "Pão brioche, blend 150g na chapa, queijo prato, alface americana, tomate e cebola roxa.",
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "combo-duplo",
+      "name": "Combo Smash Duplo",
+      "category": "combos",
+      "price": 39.90,
+      "featured": true,
+      "available": true,
+      "ingredients": "Smash Duplo Bacon + batata rústica individual + refrigerante lata 350ml.",
+      "image": "https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "batata-cheddar",
+      "name": "Batata Cheddar e Bacon",
+      "category": "sides",
+      "price": 21.00,
+      "featured": true,
+      "available": true,
+      "ingredients": "Porção 300g de batata palito crocante coberta com creme de cheddar e farofa de bacon.",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": "coca-lata",
+      "name": "Coca-Cola Lata 350ml",
+      "category": "drinks",
+      "price": 6.00,
+      "featured": false,
+      "available": true,
+      "ingredients": "Lata 350ml bem gelada (tradicional ou sem açúcar).",
+      "image": "https://images.unsplash.com/photo-1554866585-cd94860890b7?auto=format&fit=crop&w=800&q=80"
+    }
+  ]
 }

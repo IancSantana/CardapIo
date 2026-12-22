@@ -1,10 +1,59 @@
-﻿<!DOCTYPE html><html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Cardápio</title><link rel="stylesheet" href="./src/css/styles.css"></head>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#09090b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Cardápio Digital</title>
+  <link rel="stylesheet" href="./src/css/styles.css">
+</head>
 <body>
-<header class="topbar"><div class="topbar-inner"><div><h1 id="store-name">Cardápio</h1><p id="store-tagline" class="section-subtitle"></p></div><nav class="top-links"><a class="ghost-btn" href="./qrcode.html">QR Code</a><a class="ghost-btn" id="panel-link" href="./painel.html">Painel</a></nav></div></header>
-<main class="container"><input class="input" id="search-input" type="search" placeholder="Buscar lanche ou ingrediente..."><div class="chips" id="category-chips"></div><section id="featured-section"><div class="section-title"><span>Mais pedidos</span><span class="section-subtitle">O que mais sai</span></div><div class="featured-strip" id="featured-list"></div></section><section><div class="section-title"><span>Cardápio completo</span></div><div class="grid" id="product-grid"></div></section></main>
-<button class="cart-bar hidden" id="cart-bar" type="button"><span id="cart-count">0</span><span>Ver pedido</span><span id="cart-bar-total">R$ 0,00</span></button>
-<div class="modal-backdrop hidden" id="product-modal"><div class="modal"><img class="hero" id="modal-img" alt=""><div class="modal-body"><div class="modal-header"><div><h2 id="modal-name"></h2><strong id="modal-price"></strong></div><button class="close-btn" id="close-product-modal">✕</button></div><p id="modal-ingredients" class="section-subtitle"></p><textarea class="input" id="modal-note" rows="2" placeholder="Observações..."></textarea><button class="primary-btn" id="modal-add-btn">Adicionar</button></div></div></div>
-<div class="modal-backdrop hidden" id="cart-modal"><div class="modal"><div class="modal-body"><div class="modal-header"><h2>Seu pedido</h2><button class="close-btn" id="close-cart-modal">✕</button></div><div id="cart-items"></div><select class="input" id="order-type"><option value="retirada">Retirada</option><option value="delivery">Delivery</option><option value="mesa">Mesa</option></select><div id="address-group" class="hidden"><label id="address-label" class="section-subtitle"></label><input class="input" id="customer-location" placeholder="Rua/Mesa"></div><input class="input" id="customer-name" placeholder="Seu nome (opcional)"><select class="input" id="payment-method"><option value="Pix">Pix</option><option value="Dinheiro">Dinheiro</option><option value="Cartão">Cartão</option></select><div class="pix-box" id="pix-box"><span id="pix-key-text"></span><button class="ghost-btn" id="copy-pix-btn" type="button">Copiar</button></div><div class="summary-line"><span>Subtotal</span><span id="summary-subtotal"></span></div><div class="summary-line hidden" id="fee-row"><span>Taxa</span><span id="summary-fee"></span></div><div class="summary-line total"><span>Total</span><span id="summary-total"></span></div><button class="primary-btn whatsapp-btn" id="finish-order-btn" type="button">Finalizar no WhatsApp</button></div></div></div>
-<div class="toast hidden" id="toast"></div>
-<script src="./src/js/storage.js"></script><script src="./src/js/app.js"></script>
-</body></html>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand-pill"><span class="live-dot"></span><span id="top-brand">Cardápio</span></div>
+      <nav class="top-links">
+        <a class="ghost-btn" href="./qrcode.html">QR Code</a>
+        <a class="ghost-btn" id="panel-link" href="./painel.html">Painel</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero-banner">
+      <img class="hero-bg" id="hero-bg" src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80" alt="Banner da loja">
+      <div class="hero-content">
+        <span class="hero-tag">Pedido rápido no WhatsApp</span>
+        <h1 class="hero-title" id="store-name">Carregando...</h1>
+        <p class="hero-tagline" id="store-tagline"></p>
+        <div class="hero-meta">
+          <span class="meta-chip" id="store-hours"></span>
+          <span class="meta-chip" id="store-address"></span>
+        </div>
+      </div>
+    </section>
+    <div class="search-wrap">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      <input class="input" id="search-input" type="search" placeholder="Buscar lanche ou ingrediente...">
+    </div>
+    <div class="chips" id="category-chips"></div>
+    <section id="featured-section">
+      <div class="section-title">
+        <span class="title-with-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="#f97316"><path d="M12 2c.5 3.5-1.5 5.5-1.5 5.5S13 6 14 4c3 2.5 4 6 4 9a6 6 0 1 1-12 0c0-4 3-7.5 6-11z"/></svg>Mais pedidos</span>
+        <span class="section-subtitle">O que mais sai hoje</span>
+      </div>
+      <div class="featured-strip" id="featured-list"></div>
+    </section>
+    <section>
+      <div class="section-title"><span>Cardápio completo</span><span class="section-subtitle">Toque para detalhes</span></div>
+      <div class="grid" id="product-grid"></div>
+    </section>
+  </main>
+  <button class="cart-bar hidden" id="cart-bar" type="button"><span id="cart-count">0</span><span>Ver pedido</span><span id="cart-bar-total">R$ 0,00</span></button>
+  <div class="modal-backdrop hidden" id="product-modal"><div class="modal"><img class="hero" id="modal-img" alt=""><div class="modal-body"><div class="modal-header"><div><h2 id="modal-name"></h2><strong id="modal-price" style="color:var(--accent)"></strong></div><button class="close-btn" id="close-product-modal">✕</button></div><p id="modal-ingredients" class="section-subtitle"></p><textarea class="input" id="modal-note" rows="2" placeholder="Observações (ex.: sem cebola, ponto da carne)..."></textarea><button class="primary-btn" id="modal-add-btn">Adicionar ao pedido</button></div></div></div>
+  <div class="modal-backdrop hidden" id="cart-modal"><div class="modal"><div class="modal-body"><div class="modal-header"><h2>Seu pedido</h2><button class="close-btn" id="close-cart-modal">✕</button></div><div id="cart-items"></div><select class="input" id="order-type"><option value="retirada">Retirar no balcão</option><option value="delivery">Delivery</option><option value="mesa">Estou na mesa</option></select><div id="address-group" class="hidden"><label id="address-label" class="section-subtitle"></label><input class="input" id="customer-location" placeholder="Rua, número e bairro"></div><input class="input" id="customer-name" placeholder="Seu nome (opcional)"><select class="input" id="payment-method"><option value="Pix">Pix</option><option value="Dinheiro">Dinheiro</option><option value="Cartão na entrega">Cartão na entrega</option></select><div class="pix-box" id="pix-box"><span id="pix-key-text"></span><button class="ghost-btn" id="copy-pix-btn" type="button">Copiar Pix</button></div><div class="summary-line"><span>Subtotal</span><span id="summary-subtotal"></span></div><div class="summary-line hidden" id="fee-row"><span>Taxa de entrega</span><span id="summary-fee"></span></div><div class="summary-line total"><span>Total</span><span id="summary-total"></span></div><button class="primary-btn whatsapp-btn" id="finish-order-btn" type="button">Finalizar no WhatsApp</button></div></div></div>
+  <div class="toast hidden" id="toast"></div>
+  <script src="./src/js/storage.js"></script>
+  <script src="./src/js/app.js"></script>
+</body>
+</html>

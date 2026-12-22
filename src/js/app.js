@@ -1,4 +1,4 @@
-﻿let config = null, cat = "all", query = "", cart = [], current = null;
+let config = null, cat = "all", query = "", cart = [], current = null;
 const subtotal = () => cart.reduce((s, i) => s + i.price * i.qty, 0);
 function totalOrder() {
 const t = document.getElementById("order-type").value;
@@ -7,7 +7,7 @@ return subtotal() + (t === "delivery" ? Number(config.store.deliveryFee || 0) : 
 function renderHeader() {
 document.title = `${config.store.name} • Cardápio`;
 document.getElementById("store-name").textContent = config.store.name;
-document.getElementById("store-tagline").textContent = `${config.store.openHours} • ${config.store.address}`;
+document.getElementById("top-brand").textContent = config.store.name; document.getElementById("store-tagline").textContent = config.store.tagline || ""; document.getElementById("store-hours").textContent = config.store.openHours || ""; document.getElementById("store-address").textContent = config.store.address || ""; if (config.store.heroImage) document.getElementById("hero-bg").src = config.store.heroImage;
 if (!config.store.panelEnabled) document.getElementById("panel-link").classList.add("hidden");
 }
 function renderChips() {
